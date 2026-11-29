@@ -1899,3 +1899,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 233 locked in on a Saturday morning from Bokaro Steel City! Leveraged the sorted property of the linked list so all duplicate values sit adjacent to one another. By holding the `current` pointer steady whenever `current.val == current.next.val` and bypassing `current.next`, consecutive runs of duplicates are cleanly unlinked in a single pass with `O(N)` time and `O(1)` auxiliary space.
 
 **Link to work:** [Day 233 - Remove Duplicates from Sorted List](./Day233/RemoveDuplicatesFromSortedList.java)
+
+### Day 234: November 29, 2026 🎯 EXPAND AROUND CENTER PALINDROMES 🎯
+
+**Today's Progress:** Mastered finding the longest palindromic substring in `O(1)` auxiliary space using two-pointer center expansion in JavaScript. Solved #5: Longest Palindromic Substring.
+
+**Thoughts:** Day 234 locked in on a Sunday night from Patna! Closed out the weekend by solving Longest Palindromic Substring without the `O(N^2)` memory overhead of a DP table. By treating every index `i` as both an odd-length center `(i, i)` and an even-length center `(i, i + 1)`, and tracking only the `start` index and `maxLength` until a single `substring` slice at the end, the solution runs cleanly in `O(N^2)` time and `O(1)` extra space.
+
+**Link to work:** [Day 234 - Longest Palindromic Substring](./Day234/LongestPalindromicSubstring.js)
