@@ -1907,3 +1907,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 234 locked in on a Sunday night from Patna! Closed out the weekend by solving Longest Palindromic Substring without the `O(N^2)` memory overhead of a DP table. By treating every index `i` as both an odd-length center `(i, i)` and an even-length center `(i, i + 1)`, and tracking only the `start` index and `maxLength` until a single `substring` slice at the end, the solution runs cleanly in `O(N^2)` time and `O(1)` extra space.
 
 **Link to work:** [Day 234 - Longest Palindromic Substring](./Day234/LongestPalindromicSubstring.js)
+
+### Day 235: November 30, 2026 🧱 HARD-LEVEL INDEX STACK 🧱
+
+**Today's Progress:** Tackled a LeetCode Hard string problem in JavaScript using an index-based boundary stack. Solved #32: Longest Valid Parentheses.
+
+**Thoughts:** Day 235 locked in on a Monday night from Hazaribagh! Kicked off the week by solving Longest Valid Parentheses in a single `O(N)` pass. Instead of pushing bracket characters onto the stack, storing indices anchored by a `-1` sentinel lets the stack dynamically track the last unmatched boundary—computing exact substring lengths via `i - stack[top]` whenever valid pairs close.
+
+**Link to work:** [Day 235 - Longest Valid Parentheses](./Day235/LongestValidParentheses.js)
