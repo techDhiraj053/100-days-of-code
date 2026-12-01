@@ -1915,3 +1915,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 235 locked in on a Monday night from Hazaribagh! Kicked off the week by solving Longest Valid Parentheses in a single `O(N)` pass. Instead of pushing bracket characters onto the stack, storing indices anchored by a `-1` sentinel lets the stack dynamically track the last unmatched boundary—computing exact substring lengths via `i - stack[top]` whenever valid pairs close.
 
 **Link to work:** [Day 235 - Longest Valid Parentheses](./Day235/LongestValidParentheses.js)
+
+### Day 236: December 1, 2026 🤖 2D DYNAMIC PROGRAMMING GRID 🤖
+
+**Today's Progress:** Mastered grid-based state transitions using bottom-up 2D Dynamic Programming in JavaScript. Solved #62: Unique Paths.
+
+**Thoughts:** Day 236 locked in on a Tuesday evening from Patna! Opened December by solving Unique Paths with a clean bottom-up 2D DP table. Pre-filling the matrix with `1`s cleanly establishes the top-row and left-column base cases in a single step, allowing each interior cell to accumulate `dp[i - 1][j] + dp[i][j - 1]` in `O(m * n)` time. Also reviewed the `O(n)` 1D row-compression and `O(1)` space combinatorics follow-ups.
+
+**Link to work:** [Day 236 - Unique Paths](./Day236/UniquePaths.js)
