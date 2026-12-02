@@ -1923,3 +1923,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 236 locked in on a Tuesday evening from Patna! Opened December by solving Unique Paths with a clean bottom-up 2D DP table. Pre-filling the matrix with `1`s cleanly establishes the top-row and left-column base cases in a single step, allowing each interior cell to accumulate `dp[i - 1][j] + dp[i][j - 1]` in `O(m * n)` time. Also reviewed the `O(n)` 1D row-compression and `O(1)` space combinatorics follow-ups.
 
 **Link to work:** [Day 236 - Unique Paths](./Day236/UniquePaths.js)
+
+### Day 237: December 2, 2026 🧭 WEIGHTED 2D DP GRID 🧭
+
+**Today's Progress:** Built on grid DP mechanics to compute minimum-cost paths using bottom-up Dynamic Programming in JavaScript. Solved #64: Minimum Path Sum.
+
+**Thoughts:** Day 237 locked in on a Wednesday night from Bokaro Steel City! Extended yesterday's 2D grid DP pattern to weighted cells in Minimum Path Sum. By initializing the top row and leftmost column with running prefix sums and choosing `Math.min(dp[i - 1][j], dp[i][j - 1])` at each interior cell, the minimum path cost builds cleanly to the bottom-right corner in `O(m * n)` time while keeping the input grid unmodified. Also reviewed the `O(n)` 1D row-compression and `O(1)` in-place space optimizations.
+
+**Link to work:** [Day 237 - Minimum Path Sum](./Day237/MinimumPathSum.js)
