@@ -1931,3 +1931,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 237 locked in on a Wednesday night from Bokaro Steel City! Extended yesterday's 2D grid DP pattern to weighted cells in Minimum Path Sum. By initializing the top row and leftmost column with running prefix sums and choosing `Math.min(dp[i - 1][j], dp[i][j - 1])` at each interior cell, the minimum path cost builds cleanly to the bottom-right corner in `O(m * n)` time while keeping the input grid unmodified. Also reviewed the `O(n)` 1D row-compression and `O(1)` in-place space optimizations.
 
 **Link to work:** [Day 237 - Minimum Path Sum](./Day237/MinimumPathSum.js)
+
+### Day 238: December 4, 2026 🪜 1D DYNAMIC PROGRAMMING TABULATION 🪜
+
+**Today's Progress:** Mastered bottom-up 1D Dynamic Programming tabulation and Fibonacci recurrence relations in JavaScript. Solved #70: Climbing Stairs.
+
+**Thoughts:** Day 238 locked in on a Friday night from Bokaro Steel City! Shifted from 2D grid DP to foundational 1D DP with Climbing Stairs. By guarding the base cases (`n <= 2`) up front and building up the DP table via `dp[i] = dp[i - 1] + dp[i - 2]`, the solution eliminates overlapping subproblem recomputation in `O(N)` time. Also reviewed the `O(1)` two-variable rolling space optimization for follow-up interviews.
+
+**Link to work:** [Day 238 - Climbing Stairs](./Day238/ClimbingStairs.js)
