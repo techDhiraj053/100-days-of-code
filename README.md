@@ -1939,3 +1939,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 238 locked in on a Friday night from Bokaro Steel City! Shifted from 2D grid DP to foundational 1D DP with Climbing Stairs. By guarding the base cases (`n <= 2`) up front and building up the DP table via `dp[i] = dp[i - 1] + dp[i - 2]`, the solution eliminates overlapping subproblem recomputation in `O(N)` time. Also reviewed the `O(1)` two-variable rolling space optimization for follow-up interviews.
 
 **Link to work:** [Day 238 - Climbing Stairs](./Day238/ClimbingStairs.js)
+
+### Day 239: December 5, 2026 ✍️ 2D STRING DP (EDIT DISTANCE) ✍️
+
+**Today's Progress:** Mastered two-string Dynamic Programming state transitions (insert, delete, replace) in JavaScript. Solved #72: Edit Distance.
+
+**Thoughts:** Day 239 locked in on a Saturday night from Bokaro Steel City! Built a clean bottom-up 2D DP table for Levenshtein Edit Distance. Setting up the empty-string prefix base cases (`dp[i][0] = i` and `dp[0][j] = j`) and taking `1 + Math.min(insert, delete, replace)` on character mismatches computes the minimum transformation cost in `O(m * n)` time. Also reviewed the `O(min(m, n))` 1D row-compression optimization for follow-up interviews.
+
+**Link to work:** [Day 239 - Edit Distance](./Day239/EditDistance.js)
