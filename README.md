@@ -1955,3 +1955,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 240 locked in on a Sunday night from Bokaro Steel City! Reached 240 straight days of problem solving by refining my bottom-up 2D DP implementation for Edit Distance. Using clean variable naming (`insert`, `del`, `replace`) alongside empty-string prefix base cases computes the exact minimum transformation cost in `O(m * n)` time.
 
 **Link to work:** [Day 240 - Edit Distance](./Day240/EditDistance.js)
+
+### Day 241: December 7, 2026 🔺 PASCAL'S TRIANGLE & 2D DP 🔺
+
+**Today's Progress:** Built Pascal's Triangle row-by-row using bottom-up 2D Dynamic Programming in JavaScript. Solved #118: Pascal's Triangle.
+
+**Thoughts:** Day 241 locked in on a Monday night from Bokaro Steel City! Kicked off the new week by generating Pascal's Triangle in `O(numRows^2)` time. Anchoring the first and last indices of each row to `1` and filling interior elements via `result[i - 1][j - 1] + result[i - 1][j]` keeps the logic concise and free of boundary conditionals. Also reviewed the `O(k)` 1D space optimization and binomial coefficient formula for Pascal's Triangle II.
+
+**Link to work:** [Day 241 - Pascal's Triangle](./Day241/PascalsTriangle.js)
