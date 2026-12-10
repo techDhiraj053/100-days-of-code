@@ -1963,3 +1963,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 241 locked in on a Monday night from Bokaro Steel City! Kicked off the new week by generating Pascal's Triangle in `O(numRows^2)` time. Anchoring the first and last indices of each row to `1` and filling interior elements via `result[i - 1][j - 1] + result[i - 1][j]` keeps the logic concise and free of boundary conditionals. Also reviewed the `O(k)` 1D space optimization and binomial coefficient formula for Pascal's Triangle II.
 
 **Link to work:** [Day 241 - Pascal's Triangle](./Day241/PascalsTriangle.js)
+
+### Day 242: December 10, 2026 🧩 1D DP + HASH SET SEGMENTATION 🧩
+
+**Today's Progress:** Mastered string segmentation using bottom-up 1D Dynamic Programming and O(1) Set lookups in JavaScript. Solved #139: Word Break.
+
+**Thoughts:** Day 242 locked in on a Thursday night from Bokaro Steel City! Solved Word Break by storing `wordDict` in a `Set` and tracking valid prefix boundaries in a 1D `dp` array anchored at `dp[0] = true`. Checking `dp[j] && set.has(s.substring(j, i))` with an early `break` cleanly avoids redundant split checks once a prefix is confirmed segmentable. Also reviewed capping the inner loop with `maxWordLen` to scale linearly on large strings.
+
+**Link to work:** [Day 242 - Word Break](./Day242/WordBreak.js)
