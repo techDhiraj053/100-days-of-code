@@ -1971,3 +1971,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 242 locked in on a Thursday night from Bokaro Steel City! Solved Word Break by storing `wordDict` in a `Set` and tracking valid prefix boundaries in a 1D `dp` array anchored at `dp[0] = true`. Checking `dp[j] && set.has(s.substring(j, i))` with an early `break` cleanly avoids redundant split checks once a prefix is confirmed segmentable. Also reviewed capping the inner loop with `maxWordLen` to scale linearly on large strings.
 
 **Link to work:** [Day 242 - Word Break](./Day242/WordBreak.js)
+
+### Day 243: December 11, 2026 🇳🇱 DUTCH NATIONAL FLAG PARTITIONING 🇳🇱
+
+**Today's Progress:** Mastered single-pass in-place three-way array partitioning in Java. Solved #75: Sort Colors.
+
+**Thoughts:** Day 243 locked in on a Friday afternoon from Patna! Implemented the Dutch National Flag algorithm using `low`, `mid`, and `high` pointers to partition `0`s, `1`s, and `2`s in a single `O(N)` pass with `O(1)` auxiliary space. Advancing `mid` only after `0` swaps and `1` matches—while holding `mid` steady after swapping with `high`—keeps every unexamined element accounted for without extra passes.
+
+**Link to work:** [Day 243 - Sort Colors](./Day243/SortColors.java)
