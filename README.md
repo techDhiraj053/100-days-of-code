@@ -1979,3 +1979,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 243 locked in on a Friday afternoon from Patna! Implemented the Dutch National Flag algorithm using `low`, `mid`, and `high` pointers to partition `0`s, `1`s, and `2`s in a single `O(N)` pass with `O(1)` auxiliary space. Advancing `mid` only after `0` swaps and `1` matches—while holding `mid` steady after swapping with `high`—keeps every unexamined element accounted for without extra passes.
 
 **Link to work:** [Day 243 - Sort Colors](./Day243/SortColors.java)
+
+### Day 244: December 12, 2026 🪟 FIXED-SIZE SLIDING WINDOW 🪟
+
+**Today's Progress:** Mastered fixed-size subarray window sliding in `O(N)` time and `O(1)` space in Java. Solved Max Sum Subarray of Size K (GeeksforGeeks).
+
+**Thoughts:** Day 244 locked in on a Saturday afternoon from Bokaro Steel City! Built a clean fixed-size sliding window by seeding the initial `k`-element sum and sliding `low` and `high` across the array in tandem. Subtracting `arr[low - 1]` and adding `arr[high]` at each step updates the window sum in `O(1)` time without redundant additions.
+
+**Link to work:** [Day 244 - Max Sum Subarray of Size K](./Day244/MaxSumSubarrayOfSizeK.java)
