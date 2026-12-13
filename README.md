@@ -1987,3 +1987,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 244 locked in on a Saturday afternoon from Bokaro Steel City! Built a clean fixed-size sliding window by seeding the initial `k`-element sum and sliding `low` and `high` across the array in tandem. Subtracting `arr[low - 1]` and adding `arr[high]` at each step updates the window sum in `O(1)` time without redundant additions.
 
 **Link to work:** [Day 244 - Max Sum Subarray of Size K](./Day244/MaxSumSubarrayOfSizeK.java)
+
+### Day 245: December 13, 2026 ✖️ KADANE'S PRODUCT VARIANT ✖️
+
+**Today's Progress:** Mastered tracking running maximum and minimum products to handle negative sign flips in Java. Solved #152: Maximum Product Subarray.
+
+**Thoughts:** Day 245 locked in on a Sunday night from Bokaro Steel City! Closed out the weekend by adapting Kadane's algorithm for multiplication. Swapping `maxProduct` and `minProduct` whenever `curr < 0` and comparing against `curr` cleanly handles both negative sign reversals and zero resets in a single `O(N)` pass with `O(1)` auxiliary space.
+
+**Link to work:** [Day 245 - Maximum Product Subarray](./Day245/MaximumProductSubarray.java)
