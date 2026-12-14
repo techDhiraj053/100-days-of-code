@@ -1995,3 +1995,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 245 locked in on a Sunday night from Bokaro Steel City! Closed out the weekend by adapting Kadane's algorithm for multiplication. Swapping `maxProduct` and `minProduct` whenever `curr < 0` and comparing against `curr` cleanly handles both negative sign reversals and zero resets in a single `O(N)` pass with `O(1)` auxiliary space.
 
 **Link to work:** [Day 245 - Maximum Product Subarray](./Day245/MaximumProductSubarray.java)
+
+### Day 246: December 14, 2026 🏠 O(1) SPACE 1D DYNAMIC PROGRAMMING 🏠
+
+**Today's Progress:** Mastered space-compressed 1D Dynamic Programming using rolling state variables in Java. Solved #198: House Robber.
+
+**Thoughts:** Day 246 locked in on a Monday night from Bokaro Steel City! Kicked off the week by solving House Robber directly in `O(1)` auxiliary space. Instead of maintaining a full `dp` table, tracking only `prev2` (`dp[i - 2]`) and `prev1` (`dp[i - 1]`) with zero-initialized sentinels handles all array lengths cleanly in a single `O(N)` pass. Also reviewed how this exact helper extends to circular arrays in House Robber II.
+
+**Link to work:** [Day 246 - House Robber](./Day246/HouseRobber.java)
