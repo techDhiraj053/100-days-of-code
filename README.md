@@ -2003,3 +2003,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 246 locked in on a Monday night from Bokaro Steel City! Kicked off the week by solving House Robber directly in `O(1)` auxiliary space. Instead of maintaining a full `dp` table, tracking only `prev2` (`dp[i - 2]`) and `prev1` (`dp[i - 1]`) with zero-initialized sentinels handles all array lengths cleanly in a single `O(N)` pass. Also reviewed how this exact helper extends to circular arrays in House Robber II.
 
 **Link to work:** [Day 246 - House Robber](./Day246/HouseRobber.java)
+
+### Day 247: December 15, 2026 🔢 UNBOUNDED-SQUARE 1D DP 🔢
+
+**Today's Progress:** Mastered minimum-count decomposition using bottom-up 1D Dynamic Programming in Java. Solved #279: Perfect Squares.
+
+**Thoughts:** Day 247 locked in on a Tuesday night from Bokaro Steel City! Modeled Perfect Squares as a Coin Change variant where candidate denominations are squares up to `i`. Anchoring `dp[0] = 0` and evaluating `1 + dp[i - j * j]` for all `j * j <= i` finds the minimum square count in `O(n * sqrt(n))` time and `O(n)` space. Also reviewed the level-order BFS shortest-path framing and the `O(sqrt(n))` number-theory approach using Lagrange's Four-Square Theorem.
+
+**Link to work:** [Day 247 - Perfect Squares](./Day247/PerfectSquares.java)
