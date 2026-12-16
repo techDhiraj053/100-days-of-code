@@ -2011,3 +2011,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 247 locked in on a Tuesday night from Bokaro Steel City! Modeled Perfect Squares as a Coin Change variant where candidate denominations are squares up to `i`. Anchoring `dp[0] = 0` and evaluating `1 + dp[i - j * j]` for all `j * j <= i` finds the minimum square count in `O(n * sqrt(n))` time and `O(n)` space. Also reviewed the level-order BFS shortest-path framing and the `O(sqrt(n))` number-theory approach using Lagrange's Four-Square Theorem.
 
 **Link to work:** [Day 247 - Perfect Squares](./Day247/PerfectSquares.java)
+
+### Day 248: December 16, 2026 🎯 VARIABLE-SIZE SLIDING WINDOW 🎯
+
+**Today's Progress:** Mastered dynamic window contraction for minimal subarray length in `O(N)` amortized time and `O(1)` space in Java. Solved #209: Minimum Size Subarray Sum.
+
+**Thoughts:** Day 248 locked in on a Wednesday morning from Bokaro Steel City! Built a variable-size sliding window that expands `high` to meet or exceed `target` and contracts `low` greedily while `sum >= target` holds. Leveraging the strictly positive input constraint keeps the running sum monotonic, allowing both pointers to traverse the array in a single linear pass. Also reviewed the `O(N log N)` prefix-sum binary search follow-up and monotonic deque adaptation for negative numbers.
+
+**Link to work:** [Day 248 - Minimum Size Subarray Sum](./Day248/MinimumSizeSubarraySum.java)
