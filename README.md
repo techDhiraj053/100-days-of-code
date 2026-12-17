@@ -2019,3 +2019,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 248 locked in on a Wednesday morning from Bokaro Steel City! Built a variable-size sliding window that expands `high` to meet or exceed `target` and contracts `low` greedily while `sum >= target` holds. Leveraging the strictly positive input constraint keeps the running sum monotonic, allowing both pointers to traverse the array in a single linear pass. Also reviewed the `O(N log N)` prefix-sum binary search follow-up and monotonic deque adaptation for negative numbers.
 
 **Link to work:** [Day 248 - Minimum Size Subarray Sum](./Day248/MinimumSizeSubarraySum.java)
+
+### Day 249: December 17, 2026 📈 O(N log N) LIS WITH BINARY SEARCH 📈
+
+**Today's Progress:** Mastered the optimal `O(N log N)` Patience Sorting + Binary Search approach for Longest Increasing Subsequence in Java. Solved #300: Longest Increasing Subsequence.
+
+**Thoughts:** Day 249 locked in on a Thursday night from Bokaro Steel City—just one day away from the 250-day milestone! Tackled the `O(N log N)` follow-up directly by maintaining a `tails` array of the smallest possible ending values for each subsequence length. Using lower-bound binary search (`tails[mid] < num`) cleanly handles duplicates for strictly increasing sequences while growing `size` only when a new maximum tail extends the sequence.
+
+**Link to work:** [Day 249 - Longest Increasing Subsequence](./Day249/LongestIncreasingSubsequence.java)
