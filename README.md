@@ -2027,3 +2027,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 249 locked in on a Thursday night from Bokaro Steel City—just one day away from the 250-day milestone! Tackled the `O(N log N)` follow-up directly by maintaining a `tails` array of the smallest possible ending values for each subsequence length. Using lower-bound binary search (`tails[mid] < num`) cleanly handles duplicates for strictly increasing sequences while growing `size` only when a new maximum tail extends the sequence.
 
 **Link to work:** [Day 249 - Longest Increasing Subsequence](./Day249/LongestIncreasingSubsequence.java)
+
+### Day 250: December 18, 2026 🏆 250-DAY MILESTONE & COIN CHANGE 🏆
+
+**Today's Progress:** Reached the 250-day streak milestone! Mastered bottom-up unbounded knapsack Dynamic Programming for minimum-coin decomposition in Java. Solved #322: Coin Change.
+
+**Thoughts:** Day 250 locked in on a Friday night from Bokaro Steel City! Celebrated 250 straight days of problem solving with Coin Change. Using `amount + 1` as an overflow-safe sentinel, anchoring `dp[0] = 0`, and iterating through each coin denomination up to `i` computes the minimum coins needed in `O(amount * coins.length)` time and `O(amount)` space—cleanly handling both zero amounts and unreachable targets. Also reviewed why greedy fails on non-canonical coin sets and how swapping loop order solves Coin Change II (#518).
+
+**Link to work:** [Day 250 - Coin Change](./Day250/CoinChange.java)
