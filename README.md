@@ -2035,3 +2035,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 250 locked in on a Friday night from Bokaro Steel City! Celebrated 250 straight days of problem solving with Coin Change. Using `amount + 1` as an overflow-safe sentinel, anchoring `dp[0] = 0`, and iterating through each coin denomination up to `i` computes the minimum coins needed in `O(amount * coins.length)` time and `O(amount)` space—cleanly handling both zero amounts and unreachable targets. Also reviewed why greedy fails on non-canonical coin sets and how swapping loop order solves Coin Change II (#518).
 
 **Link to work:** [Day 250 - Coin Change](./Day250/CoinChange.java)
+
+### Day 251: December 22, 2026 ⚖️ 0/1 KNAPSACK SUBSET SUM DP ⚖️
+
+**Today's Progress:** Mastered reducing equal-partition checks to the 1D space-optimized 0/1 Knapsack subset sum pattern in Java. Solved #416: Partition Equal Subset Sum.
+
+**Thoughts:** Day 251 locked in on a Tuesday night from Patna! Followed up Day 250's unbounded knapsack (Coin Change) with classic 0/1 Knapsack DP. After short-circuiting odd total sums, tracking reachable sums up to `sum / 2` in a 1D boolean array and traversing backwards from `target` down to `num` prevents reusing the same element twice—solving the problem in `O(N * target)` time and `O(target)` space.
+
+**Link to work:** [Day 251 - Partition Equal Subset Sum](./Day251/PartitionEqualSubsetSum.java)
