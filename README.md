@@ -2043,3 +2043,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 251 locked in on a Tuesday night from Patna! Followed up Day 250's unbounded knapsack (Coin Change) with classic 0/1 Knapsack DP. After short-circuiting odd total sums, tracking reachable sums up to `sum / 2` in a 1D boolean array and traversing backwards from `target` down to `num` prevents reusing the same element twice—solving the problem in `O(N * target)` time and `O(target)` space.
 
 **Link to work:** [Day 251 - Partition Equal Subset Sum](./Day251/PartitionEqualSubsetSum.java)
+
+### Day 252: December 23, 2026 🧬 2D STRING DP (LCS) 🧬
+
+**Today's Progress:** Mastered two-string subsequence matching using bottom-up 2D Dynamic Programming in Java. Solved #1143: Longest Common Subsequence.
+
+**Thoughts:** Day 252 locked in on a Wednesday night from Patna! Applied the same `(m + 1) x (n + 1)` 2D string DP grid from Edit Distance to Longest Common Subsequence. Relying on Java's zero-initialized array for the empty-prefix borders, advancing diagonally on matching characters, and taking `Math.max(dp[i - 1][j], dp[i][j - 1])` on mismatches computes the LCS length cleanly in `O(m * n)` time and space. Also reviewed the `O(min(m, n))` 1D row-compression trick and how LCS feeds directly into Longest Palindromic Subsequence (#516) and Delete Operation for Two Strings (#583).
+
+**Link to work:** [Day 252 - Longest Common Subsequence](./Day252/LongestCommonSubsequence.java)
