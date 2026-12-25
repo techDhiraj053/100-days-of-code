@@ -2059,3 +2059,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 253 locked in on a Thursday night from Patna! Shifted from 2D DP tables to graph traversal by tackling Number of Islands. Flipping visited land cells to `'0'` in-place acts as a built-in visited tracker, and placing the bounds and water check at the top of `dfs` keeps all four directional calls concise. Runs in `O(m * n)` time with `O(m * n)` worst-case recursion stack space. Also reviewed the iterative BFS `O(min(m, n))` queue-space trade-off, keeping the input immutable with a visited matrix, and Union-Find for dynamic island merges.
 
 **Link to work:** [Day 253 - Number of Islands](./Day253/NumberOfIslands.java)
+
+### Day 254: December 25, 2026 🔄 DIRECTED GRAPH CYCLE DETECTION (3-STATE DFS) 🔄
+
+**Today's Progress:** Mastered cycle detection in directed prerequisite graphs using 3-state DFS colouring in Java. Solved #207: Course Schedule.
+
+**Thoughts:** Day 254 locked in on a Friday evening from Patna! Stepped from grid DFS into general directed graphs with Course Schedule. Modelling courses as directed edges `bi -> ai` and tracking three states (`0` unvisited, `1` active stack, `2` finished) catches back-edge cycles cleanly while skipping already verified subgraphs in `O(V + E)` time and space. Also reviewed the iterative BFS alternative (Kahn's Algorithm) and how post-order collection extends directly to Course Schedule II (#210).
+
+**Link to work:** [Day 254 - Course Schedule](./Day254/CourseSchedule.java)
