@@ -2067,3 +2067,11 @@ This journey has fundamentally changed how I approach problem-solving, data stru
 **Thoughts:** Day 254 locked in on a Friday evening from Patna! Stepped from grid DFS into general directed graphs with Course Schedule. Modelling courses as directed edges `bi -> ai` and tracking three states (`0` unvisited, `1` active stack, `2` finished) catches back-edge cycles cleanly while skipping already verified subgraphs in `O(V + E)` time and space. Also reviewed the iterative BFS alternative (Kahn's Algorithm) and how post-order collection extends directly to Course Schedule II (#210).
 
 **Link to work:** [Day 254 - Course Schedule](./Day254/CourseSchedule.java)
+
+### Day 255: December 26, 2026 🍊 MULTI-SOURCE GRID BFS 🍊
+
+**Today's Progress:** Mastered level-by-level multi-source Breadth-First Search on 2D grids in Java. Solved #994: Rotting Oranges.
+
+**Thoughts:** Day 255 locked in on a Saturday night from Bokaro Steel City! Completed the core graph traversal trio (grid DFS, 3-state directed DFS, and multi-source BFS) with Rotting Oranges. Seeding all initial rotten oranges into the queue at minute 0, marking fresh neighbors rotten upon enqueueing to prevent duplicates, and incrementing `minutes` only when a wave infects at least one fresh orange computes the minimum elapsed time in `O(m * n)` time and space. Tracking `fresh` down to `0` also catches isolated unreachable oranges without rescanning the grid.
+
+**Link to work:** [Day 255 - Rotting Oranges](./Day255/RottingOranges.java)
